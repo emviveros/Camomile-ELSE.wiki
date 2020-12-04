@@ -11,7 +11,7 @@ To compile Camomile-ELSE in Windows first you will need to Install dependencies 
 	  
 ![image](https://user-images.githubusercontent.com/3089536/100959747-b3a16080-34fd-11eb-987f-029d84224cb7.png)
 
-- Add _dirent.h_ and _unistd.h_ files to `C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include`
+- Add _dirent.h_ and _unistd.h_ files to `C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include`. These files are needed to compile ELSE library in Camomile.
   - download `dirent.h` from https://github.com/tronkko/dirent/releases
   - download `unistd.h` from https://github.com/win32ports/unistd_h
 
