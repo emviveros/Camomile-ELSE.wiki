@@ -81,7 +81,7 @@ cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\LV2\Builds\Vis
 ```
 
 ---
-if a clean is needed for whatever need do:
+if you need to clean build for whatever do:
 
 for clean Effect compilation, in `Camomile-ELSE\Effect\Builds\VisualStudio2015` folder do:
 ```
