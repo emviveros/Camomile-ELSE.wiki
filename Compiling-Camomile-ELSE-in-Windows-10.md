@@ -78,12 +78,12 @@ LV2 compilation already doesn't available. Soon...
 ---
 if a clean is needed for whatever need do:
 
-for clean Effect compilation
+for clean Effect compilation, in `Camomile-ELSE\Effect\Builds\VisualStudio2015` folder do:
 ```
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" CamomileFx.sln /t:clean /p:Configuration=Release /p:Platform=x64
 ```
 
-for clean Instrument compilation
+for clean Instrument compilation, in `Camomile-ELSE\Instrument\Builds\VisualStudio2015` folder do:
 ```
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" Camomile.sln /t:clean /p:Configuration=Release /p:Platform=x64
 ```
