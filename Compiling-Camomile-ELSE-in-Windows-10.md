@@ -73,7 +73,12 @@ cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Effect\Builds\
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" Camomile.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
 
-LV2 compilation already doesn't available. Soon...
+Compile Camomile-ELSE LV2 dll
+```
+cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\LV2\Builds\VisualStudio2015\
+
+"C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" CamomileLV2.sln /nologo /p:Configuration=Release /p:Platform=x64
+```
 
 ---
 if a clean is needed for whatever need do:
