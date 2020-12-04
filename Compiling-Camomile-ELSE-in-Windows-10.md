@@ -76,3 +76,14 @@ cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Effect\Builds\
 LV2 compilation already doesn't available. Soon...
 
 ---
+if a clean is needed for whatever need do:
+
+for clean Effect compilation
+```
+"C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" CamomileFx.sln /t:clean /p:Configuration=Release /p:Platform=x64
+```
+
+for clean Instrument compilation
+```
+"C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" Camomile.sln /t:clean /p:Configuration=Release /p:Platform=x64
+```
