@@ -50,7 +50,7 @@ Copy _pthread-win32_ compilation to apropriate directory in "Camomile-ELSE\Depen
 cp ./pthread-win32/pthread.h ./Camomile-ELSE/Dependencies/LibPd/pure-data/src/pthread.h  && cp ./pthread-win32/sched.h ./Camomile-ELSE/Dependencies/LibPd/pure-data/src/sched.h && cp ./pthread-win32/semaphore.h ./Camomile-ELSE/Dependencies/LibPd/pure-data/src/semaphore.h && cp ./pthread-win32/lib/pthread_lib.lib ./Camomile-ELSE/Dependencies/LibPdBuild/VisualStudio2015/pthread.lib && cp ./pthread-win32/lib/pthread_lib.lib ./Camomile-ELSE/Dependencies/LibPdBuild/pthread.lib
 ```
 
-Go to command prompt to compile LibPd and:
+Go to command prompt to compile **_LibPd_** and:
 ```
 cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Dependencies\LibPdBuild\VisualStudio2015
 
@@ -59,21 +59,21 @@ cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Dependencies\L
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" libpd.sln /t:libpdstatic /nologo /verbosity:quiet /p:Configuration=Release /p:Platform=x64
 ```
 
-Now compile Camomile-ELSE vst3 Effects
+Now compile _**Camomile-ELSE vst3 Effects**_
 ```
 cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Effect\Builds\VisualStudio2015\
 
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" CamomileFx.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
 
-Compile Camomile-ELSE vst3 Instruments
+Compile _**Camomile-ELSE vst3 Instruments**_
 ```
 cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Effect\Builds\VisualStudio2015\
 
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" Camomile.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
 
-Compile Camomile-ELSE LV2 dll
+Compile _**Camomile-ELSE LV2 dll**_
 ```
 cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\LV2\Builds\VisualStudio2015\
 
