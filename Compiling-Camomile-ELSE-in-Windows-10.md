@@ -33,7 +33,7 @@ sed -i 's/MultiThreadedDebugDLL/MultiThreadedDebug/' pthread_lib.2015.vcxproj
 
 Open command prompt to compile pthread
 ```
-cd C:\Users\Esteban\Documents\PortableGit\PortableGit\pthread-win32
+cd C:\Users\<<your_user>>\Documents\PortableGit\PortableGit\pthread-win32
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" pthread.2015.sln /t:pthread_lib /nologo /verbosity:quiet /p:Configuration=Release /p:Platform=x64 /p:OutDir=lib/
 ```
 
