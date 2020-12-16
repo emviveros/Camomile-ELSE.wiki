@@ -1,5 +1,3 @@
-**WARNING** - Compilation of Camomile-ELSE disponible in this repository will be available only after ELSE beta36 release.
-
 To compile Camomile-ELSE in Windows first you will need to Install dependencies to set your compiling environment.
 
 ## Install Dependencies:
