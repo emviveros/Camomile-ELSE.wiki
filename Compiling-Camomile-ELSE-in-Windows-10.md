@@ -1,7 +1,7 @@
 To compile Camomile-ELSE in Windows first you will need to Install dependencies to set your compiling environment.
 
 ## Install Dependencies:
-##### - Install **git-portable**: https://github.com/git-for-windows/git/releases/download/v2.29.2.windows.1/PortableGit-2.29.2-64-bit.7z.exe
+ - Install **git-portable**: https://github.com/git-for-windows/git/releases/download/v2.29.2.windows.1/PortableGit-2.29.2-64-bit.7z.exe
   - will use _git-bash_
   - in this tutorial I assume you will install **git-portable** in folder: `C:\Users\<<your_user>>\Documents\`
 - Install CMake:  https://github.com/Kitware/CMake/releases/download/v3.18.4/cmake-3.18.4-win64-x64.msi
@@ -21,7 +21,7 @@ To compile Camomile-ELSE in Windows first you will need to Install dependencies 
 
 ### Compile pthread
 
-open git-bash
+##### open git-bash
 ```
 git clone -q https://github.com/GerHobbelt/pthread-win32.git
 
@@ -32,7 +32,7 @@ sed -i 's/MultiThreadedDLL/MultiThreaded/' pthread_lib.2015.vcxproj
 sed -i 's/MultiThreadedDebugDLL/MultiThreadedDebug/' pthread_lib.2015.vcxproj
 ```
 
-Open command prompt to compile pthread
+##### Open command prompt to compile pthread
 ```
 cd C:\Users\<<your_user>>\Documents\PortableGit\PortableGit\pthread-win32
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" pthread.2015.sln /t:pthread_lib /nologo /verbosity:quiet /p:Configuration=Release /p:Platform=x64 /p:OutDir=lib/
@@ -41,17 +41,17 @@ cd C:\Users\<<your_user>>\Documents\PortableGit\PortableGit\pthread-win32
 ### Compile Camomile-ELSE
 come back to _git-bash_ and...
 
-Clone Camomile-ELSE repository
+##### Clone Camomile-ELSE repository
 ```
 cd ..
 git clone --recursive https://github.com/emviveros/Camomile-ELSE.git
 ```
-Copy _pthread-win32_ compilation to apropriate directory in "Camomile-ELSE\Dependencies"
+##### Copy _pthread-win32_ compilation to apropriate directory in "Camomile-ELSE\Dependencies"
 ```
 cp ./pthread-win32/pthread.h ./Camomile-ELSE/Dependencies/LibPd/pure-data/src/pthread.h  && cp ./pthread-win32/sched.h ./Camomile-ELSE/Dependencies/LibPd/pure-data/src/sched.h && cp ./pthread-win32/semaphore.h ./Camomile-ELSE/Dependencies/LibPd/pure-data/src/semaphore.h && cp ./pthread-win32/lib/pthread_lib.lib ./Camomile-ELSE/Dependencies/LibPdBuild/VisualStudio2015/pthread.lib && cp ./pthread-win32/lib/pthread_lib.lib ./Camomile-ELSE/Dependencies/LibPdBuild/pthread.lib
 ```
 
-Go to command prompt to compile **_LibPd_** and:
+##### Go to command prompt to compile **_LibPd_** and:
 ```
 cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Dependencies\LibPdBuild\VisualStudio2015
 
@@ -60,7 +60,7 @@ cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Dependencies\L
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" libpd.sln /t:libpdstatic /nologo /verbosity:quiet /p:Configuration=Release /p:Platform=x64
 ```
 
-Now compile _**Camomile-ELSE vst3 Effects**_
+##### Now compile _**Camomile-ELSE vst3 Effects**_
 ```
 cd ../../..
 cd Effect\Builds\VisualStudio2015\
@@ -68,7 +68,7 @@ cd Effect\Builds\VisualStudio2015\
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" CamomileFx.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
 
-Compile _**Camomile-ELSE vst3 Instruments**_
+##### Compile _**Camomile-ELSE vst3 Instruments**_
 ```
 cd ../../..
 cd Instruments\Builds\VisualStudio2015\
@@ -76,7 +76,7 @@ cd Instruments\Builds\VisualStudio2015\
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" Camomile.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
 
-Compile _**Camomile-ELSE LV2 dll**_
+##### Compile _**Camomile-ELSE LV2 dll**_
 ```
 cd ../../..
 cd LV2\Builds\VisualStudio2015\
