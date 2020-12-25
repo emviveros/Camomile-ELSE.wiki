@@ -1,7 +1,7 @@
 To compile Camomile-ELSE in Windows first you will need to Install dependencies to set your compiling environment.
 
 ## Install Dependencies:
-- Install **git-portable**: https://github.com/git-for-windows/git/releases/download/v2.29.2.windows.1/PortableGit-2.29.2-64-bit.7z.exe
+####- Install **git-portable**: https://github.com/git-for-windows/git/releases/download/v2.29.2.windows.1/PortableGit-2.29.2-64-bit.7z.exe
   - will use _git-bash_
   - in this tutorial I assume you will install **git-portable** in folder: `C:\Users\<<your_user>>\Documents\`
 - Install CMake:  https://github.com/Kitware/CMake/releases/download/v3.18.4/cmake-3.18.4-win64-x64.msi
