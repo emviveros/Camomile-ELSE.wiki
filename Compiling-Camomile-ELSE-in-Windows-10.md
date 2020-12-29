@@ -62,24 +62,21 @@ cd C:\Users\<<your_user>>\<<PortableGit_directory>>\Camomile-ELSE\Dependencies\L
 
 ##### Now compile _**Camomile-ELSE vst3 Effects**_
 ```
-cd ../../..
-cd Effect\Builds\VisualStudio2015\
+cd ../../..\Effect\Builds\VisualStudio2015\
 
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" CamomileFx.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
 
 ##### Compile _**Camomile-ELSE vst3 Instruments**_
 ```
-cd ../../..
-cd Instruments\Builds\VisualStudio2015\
+cd ../../..\Instruments\Builds\VisualStudio2015\
 
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" Camomile.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
 
 ##### Compile _**Camomile-ELSE LV2 dll**_
 ```
-cd ../../..
-cd LV2\Builds\VisualStudio2015\
+cd ../../..\LV2\Builds\VisualStudio2015\
 
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" CamomileLV2.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
