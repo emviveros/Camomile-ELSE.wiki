@@ -69,7 +69,7 @@ cd ../../..\Effect\Builds\VisualStudio2015\
 
 ##### Compile _**Camomile-ELSE vst3 Instruments**_
 ```
-cd ../../..\Instruments\Builds\VisualStudio2015\
+cd ../../..\Instrument\Builds\VisualStudio2015\
 
 "C:\Program Files (x86)\MSBuild\14.0\Bin\amd64\MSBuild.exe" Camomile.sln /nologo /p:Configuration=Release /p:Platform=x64
 ```
